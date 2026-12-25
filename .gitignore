@@ -1,0 +1,5 @@
+.env
+*token*
+*secret*
+*.p12
+*.key
